@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Atelier Excel — Les bases</title><link rel="icon" href="logo.png">
+<title>Atelier Excel — Apprendre le tableur pas à pas</title><link rel="icon" href="logo.png">
 <meta name="description" content="40 leçons Excel avec cours, exemples et exercices dans une vraie grille. Par TECHXPERT.">
 <style>:root{--bg:#f4f6f9;--pn:#fff;--tx:#1c2430;--mu:#5d6b7c;--bd:#d9dfe7;--ac:#217346;--ac2:#14566b;--hd:linear-gradient(90deg,#0f2a50,#12305a 55%,#14566b);--cell:#fff;--ch:#e8ebef;--grid:#d4d9df;--code:#eef2f6;--sel:rgba(33,115,70,.15)}
 :root[data-theme=dark]{--bg:#0e141c;--pn:#18212c;--tx:#e5ebf2;--mu:#9aa9ba;--bd:#2b3847;--ac:#3fb27a;--ac2:#4aa6c2;--cell:#1d2733;--ch:#26323f;--grid:#33414f;--code:#101821;--sel:rgba(63,178,122,.22)}
@@ -135,8 +135,32 @@ main,.lay>*{min-width:0}.dpage{min-width:0;max-width:860px;margin:0 auto;font-si
 #dtop.on{opacity:1;visibility:visible;transform:none}
 @media(max-width:900px){.dtoc{top:60px}}
 @media print{.dtool,.dtoc,#dtop{display:none!important}}
+
+#side:not(.open){box-shadow:none}
+.dtoc{background:var(--bg)!important;backdrop-filter:none}
+.dpage td,.dpage th{overflow-wrap:normal;word-break:normal;hyphens:none}
+.dpage table{min-width:0}.dpage table table{min-width:0}
+.dpage table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.dpage table th,.dpage table td{min-width:92px}
+@media(max-width:560px){
+ #bdoc,#bres{max-width:none!important;overflow:visible!important}
+ header .hb .lb{display:none}
+ header .hb{min-width:38px;justify-content:center}
+ header h1{font-size:.95rem!important;line-height:1.1}
+ .dpage{font-size:1rem;line-height:1.6}
+ .dpage h1{font-size:1.3rem}
+ .dpage h2{font-size:1.1rem;gap:10px;margin-top:28px}
+ .dpage h2 .nb{width:30px;height:30px;font-size:.9rem}
+ .dpage h3.fn{font-size:.98rem;padding:6px 12px}
+ .dpage ul,.dpage ol{padding-left:20px}
+ .dtool .btn{flex:1;text-align:center}
+ .dtoc a{padding:6px 12px;font-size:.8rem}
+ #dtop{width:42px;height:42px}
+}
+@media(min-width:561px) and (max-width:900px){.dpage{padding:0 8px}header .hb .lb{display:inline}}
+header .hb{white-space:nowrap}header h1 small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34vw}
 </style></head><body>
-<header><button class="hb" id="bmenu" aria-label="Sommaire">☰</button><img id="lg" src="logo.png" alt="TECHXPERT"><div><h1>Atelier Excel<small>Apprendre le tableur pas à pas · TECHXPERT</small></h1></div><span class="sp"></span><div><div class="pgw"><div id="pg"></div></div><span id="pgt"></span></div><a class="hb" id="bdoc" href="#/doc" title="Lire le résumé des leçons">📖 Résumé</a><a class="hb dlx" data-f="cours_excel_v2.xlsx" href="#">Cours .xlsx</a><a class="hb dlx" data-f="exercice_mitambatra_v2.xlsx" href="#">Exercices .xlsx</a><button class="hb" id="bres">📋 Résultats</button><button class="hb" id="gchip">👥</button><button class="hb" id="bth" aria-label="Thème">◐</button></header>
+<header><button class="hb" id="bmenu" aria-label="Sommaire">☰</button><img id="lg" src="logo.png" alt="TECHXPERT"><div><h1>Atelier Excel<small>Apprendre le tableur pas à pas · TECHXPERT</small></h1></div><span class="sp"></span><div><div class="pgw"><div id="pg"></div></div><span id="pgt"></span></div><a class="hb" id="bdoc" href="#/doc" title="Lire le résumé des leçons">📖<span class="lb"> Résumé</span></a><a class="hb dlx" data-f="cours_excel_v2.xlsx" href="#">Cours .xlsx</a><a class="hb dlx" data-f="exercice_mitambatra_v2.xlsx" href="#">Exercices .xlsx</a><button class="hb" id="bres">📋<span class="lb"> Résultats</span></button><button class="hb" id="gchip">👥</button><button class="hb" id="bth" aria-label="Thème">◐</button></header>
 <template id="docT"><div class="dpage"><div class="dtool"><a class="btn pri" href="lecon_excel.docx" download="Lecon_Excel_TECHXPERT.docx">⬇ Télécharger .docx</a><button class="btn" type="button" onclick="window.print()">🖨 Imprimer</button></div><h1>Leçon : les fonctions clés de Microsoft Excel</h1><div class="dtoc"><a href="#d0">Introduction</a><a href="#d1">1 · Calcul de base</a><a href="#d2">2 · Logiques</a><a href="#d3">3 · Texte</a><a href="#d4">4 · Comptage</a><a href="#d5">5 · Recherche</a><a href="#d6">6 · Utilitaires</a><a href="#d7">7 · Fonctionnalités</a></div><p>Le logiciel Microsoft Excel permet d'automatiser des calculs, d'analyser des données textuelles et de rechercher des informations grâce à des fonctions prédéfinies.</p>
 <h2 id="d0"><span class="nb">0</span>Introduction aux bases d'Excel : la grille et le repérage</h2>
 <p>Pour utiliser des formules dans Excel, il faut d'abord comprendre comment le logiciel s'organise. Une feuille Excel est une immense grille composée de deux éléments principaux :</p>

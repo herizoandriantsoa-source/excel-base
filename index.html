@@ -159,8 +159,34 @@ main,.lay>*{min-width:0}.dpage{min-width:0;max-width:860px;margin:0 auto;font-si
 }
 @media(min-width:561px) and (max-width:900px){.dpage{padding:0 8px}header .hb .lb{display:inline}}
 header .hb{white-space:nowrap}header h1 small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:34vw}
+
+.rx{position:relative;display:inline-flex;align-items:center;gap:6px;flex:none;color:#fff}
+.rx .rxt{font-size:.78rem;opacity:.85;margin-right:2px;white-space:nowrap}
+.rx .rxb{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:.84rem;font-weight:700;color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:5px 11px;cursor:pointer;line-height:1;transition:background .15s,border-color .15s}
+.rx .rxb svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.rx .rxb:hover:not([disabled]){background:rgba(255,255,255,.3);border-color:#fff}
+.rx .rxb[disabled]{cursor:default}
+.rx .rxb.on{background:#fff;border-color:#fff;color:#14566b}
+.rx .rxb.on svg{fill:currentColor}
+.rx .rxm{position:absolute;right:0;top:calc(100% + 10px);z-index:50;background:var(--pn,#fff);color:var(--tx,#17222f);border:1px solid var(--bd,#d9e0e8);border-radius:10px;padding:8px 12px;font-size:.82rem;font-weight:600;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.25);opacity:0;visibility:hidden;transition:opacity .2s}
+.rx .rxm.show{opacity:1;visibility:visible}
+@media(max-width:900px){.rx .rxt{display:none}}
+@media(max-width:560px){.rx{gap:4px}.rx .rxb{padding:5px 8px;gap:4px;font-size:.78rem}.rx .rxb svg{width:14px;height:14px}}
+@media print{.rx{display:none}}
+
+.rx .rxt{display:none}
+@media(max-width:1180px){header h1 small{display:none}}
+@media(max-width:900px){header .pgw{width:64px}#pgt{display:none}header .dlx{padding:6px 9px;font-size:.74rem}}
+@media(max-width:700px){header .dlx{display:none}}
+@media(max-width:560px){header h1{display:none}header .hb{padding:6px 9px}}
+@media(max-width:560px){header{gap:6px!important;padding-left:10px!important;padding-right:10px!important}header #lg{height:34px}}
+@media(max-width:560px){header #gchip{max-width:40px;overflow:hidden;white-space:nowrap}header .hb{min-width:36px}}
 </style></head><body>
-<header><button class="hb" id="bmenu" aria-label="Sommaire">☰</button><img id="lg" src="logo.png" alt="TECHXPERT"><div><h1>Atelier Excel<small>Apprendre le tableur pas à pas · TECHXPERT</small></h1></div><span class="sp"></span><div><div class="pgw"><div id="pg"></div></div><span id="pgt"></span></div><a class="hb" id="bdoc" href="#/doc" title="Lire le résumé des leçons">📖<span class="lb"> Résumé</span></a><a class="hb dlx" data-f="cours_excel_v2.xlsx" href="#">Cours .xlsx</a><a class="hb dlx" data-f="exercice_mitambatra_v2.xlsx" href="#">Exercices .xlsx</a><button class="hb" id="bres">📋<span class="lb"> Résultats</span></button><button class="hb" id="gchip">👥</button><button class="hb" id="bth" aria-label="Thème">◐</button></header>
+<header><button class="hb" id="bmenu" aria-label="Sommaire">☰</button><img id="lg" src="logo.png" alt="TECHXPERT"><div><h1>Atelier Excel<small>Apprendre le tableur pas à pas · TECHXPERT</small></h1></div><span class="sp"></span><div class="rx" id="rx" data-key="excel-base"><span class="rxt">Cette page vous est utile ?</span>
+<button type="button" class="rxb" data-v="up" aria-label="J'aime cette page" title="J'aime"><svg viewBox="0 0 24 24"><path d="M7 11v9H4v-9zM7 11l4-8a2 2 0 0 1 2 2v4h6a2 2 0 0 1 2 2.3l-1.3 7a2 2 0 0 1-2 1.7H7"/></svg><b class="n">–</b></button>
+<button type="button" class="rxb" data-v="down" aria-label="Je n'aime pas cette page" title="Je n'aime pas"><svg viewBox="0 0 24 24"><path d="M17 13V4h3v9zM17 13l-4 8a2 2 0 0 1-2-2v-4H5a2 2 0 0 1-2-2.3l1.3-7A2 2 0 0 1 6.3 5H17"/></svg><b class="n">–</b></button>
+<span class="rxm" role="status" aria-live="polite"></span></div>
+<div><div class="pgw"><div id="pg"></div></div><span id="pgt"></span></div><a class="hb" id="bdoc" href="#/doc" title="Lire le résumé des leçons">📖<span class="lb"> Résumé</span></a><a class="hb dlx" data-f="cours_excel_v2.xlsx" href="#">Cours .xlsx</a><a class="hb dlx" data-f="exercice_mitambatra_v2.xlsx" href="#">Exercices .xlsx</a><button class="hb" id="bres">📋<span class="lb"> Résultats</span></button><button class="hb" id="gchip">👥</button><button class="hb" id="bth" aria-label="Thème">◐</button></header>
 <template id="docT"><div class="dpage"><div class="dtool"><a class="btn pri" href="lecon_excel.docx" download="Lecon_Excel_TECHXPERT.docx">⬇ Télécharger .docx</a><button class="btn" type="button" onclick="window.print()">🖨 Imprimer</button></div><h1>Leçon : les fonctions clés de Microsoft Excel</h1><div class="dtoc"><a href="#d0">Introduction</a><a href="#d1">1 · Calcul de base</a><a href="#d2">2 · Logiques</a><a href="#d3">3 · Texte</a><a href="#d4">4 · Comptage</a><a href="#d5">5 · Recherche</a><a href="#d6">6 · Utilitaires</a><a href="#d7">7 · Fonctionnalités</a></div><p>Le logiciel Microsoft Excel permet d'automatiser des calculs, d'analyser des données textuelles et de rechercher des informations grâce à des fonctions prédéfinies.</p>
 <h2 id="d0"><span class="nb">0</span>Introduction aux bases d'Excel : la grille et le repérage</h2>
 <p>Pour utiliser des formules dans Excel, il faut d'abord comprendre comment le logiciel s'organise. Une feuille Excel est une immense grille composée de deux éléments principaux :</p>
@@ -1490,4 +1516,25 @@ document.addEventListener('DOMContentLoaded',()=>{
  $('#resReset').onclick=()=>{if(confirm('Effacer les résultats de ce groupe ?')){RES={};LS.set(resKey(),RES);buildNav();showResults()}};
  chip();buildNav();route()});
 
+
+// Réactions J'aime / Je n'aime pas (compteur partagé via Abacus, sans base de données)
+(function(){
+  var NS='herizo-techxpert-pages',API='https://abacus.jasoncameron.dev';
+  var box=document.getElementById('rx');if(!box)return;
+  var key=box.dataset.key,btn={up:box.querySelector('[data-v=up]'),down:box.querySelector('[data-v=down]')},msg=box.querySelector('.rxm');
+  var LS='rx:'+key,mine=null;try{mine=localStorage.getItem(LS)}catch(e){}
+  function url(a,v){return API+'/'+a+'/'+NS+'/'+key+'-'+v}
+  function fmt(n){return n>=1000?(n/1000).toFixed(n>=10000?0:1).replace('.',',')+' k':String(n)}
+  function setN(v,n){btn[v].querySelector('.n').textContent=(typeof n==='number')?fmt(n):'–'}
+  function to(u,o){var c=window.AbortController?new AbortController():null,t=setTimeout(function(){c&&c.abort()},6000);return fetch(u,Object.assign({signal:c&&c.signal},o||{})).then(function(r){clearTimeout(t);return r})}
+  function load(){['up','down'].forEach(function(v){
+    to(url('get',v)).then(function(r){return r.status===404?{value:0}:r.json()}).then(function(j){setN(v,typeof j.value==='number'?j.value:0)}).catch(function(){setN(v)})})}
+  var tm;function say(t){msg.textContent=t;msg.classList.add('show');clearTimeout(tm);tm=setTimeout(function(){msg.classList.remove('show')},3500)}
+  function lock(f){btn.up.disabled=btn.down.disabled=true;if(mine){btn[mine].classList.add('on');btn[mine].setAttribute('aria-pressed','true');if(f)say('Merci pour votre avis.')}}
+  if(mine)lock();
+  ['up','down'].forEach(function(v){btn[v].addEventListener('click',function(){
+    if(mine)return;mine=v;try{localStorage.setItem(LS,v)}catch(e){}lock(true);
+    to(url('hit',v)).then(function(r){return r.json()}).then(function(j){if(typeof j.value==='number')setN(v,j.value);else load()}).catch(function(){say('Merci pour votre avis (compteur indisponible).')})})});
+  load();
+})();
 </script></body></html>
